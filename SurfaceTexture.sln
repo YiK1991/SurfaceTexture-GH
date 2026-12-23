@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{F6D8A5D3-1BFB-43B0-85F1-713EC70BAA51}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SurfaceTexture.Core", "src\SurfaceTexture.Core\SurfaceTexture.Core.csproj", "{5023B01D-9588-4C71-A99D-E1CC5A864AE3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SurfaceTexture.Grasshopper", "src\SurfaceTexture.Grasshopper\SurfaceTexture.Grasshopper.csproj", "{9C28EB47-E105-42D3-93AA-042B5384B80B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5023B01D-9588-4C71-A99D-E1CC5A864AE3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5023B01D-9588-4C71-A99D-E1CC5A864AE3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5023B01D-9588-4C71-A99D-E1CC5A864AE3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5023B01D-9588-4C71-A99D-E1CC5A864AE3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9C28EB47-E105-42D3-93AA-042B5384B80B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C28EB47-E105-42D3-93AA-042B5384B80B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C28EB47-E105-42D3-93AA-042B5384B80B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C28EB47-E105-42D3-93AA-042B5384B80B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{5023B01D-9588-4C71-A99D-E1CC5A864AE3} = {F6D8A5D3-1BFB-43B0-85F1-713EC70BAA51}
+		{9C28EB47-E105-42D3-93AA-042B5384B80B} = {F6D8A5D3-1BFB-43B0-85F1-713EC70BAA51}
+	EndGlobalSection
+EndGlobal

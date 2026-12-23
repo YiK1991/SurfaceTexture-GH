@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <RootNamespace>SurfaceTexture.Grasshopper.Core</RootNamespace>
+    <AssemblyName>SurfaceTexture.Core</AssemblyName>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <Title>Surface Texture Core</Title>
+    <Authors>SurfaceTexture Authors</Authors>
+    <Company>SurfaceTexture Authors</Company>
+    <Product>Surface Texture Core</Product>
+    <Description>Host-free pure math, texture field, chart, TIN, and budget core for Surface Texture.</Description>
+  </PropertyGroup>
+</Project>

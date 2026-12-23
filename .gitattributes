@@ -1,0 +1,4 @@
+# Case geometry carriers are byte-identity inputs: their declared sha256 and Git
+# blob OID are checked against the bytes on disk, so they must never undergo EOL
+# conversion on checkout.
+tests/SurfaceTexture.Tests/stvs/cases/assets/** -text

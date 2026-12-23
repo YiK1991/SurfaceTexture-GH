@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net7.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>SurfaceTexture.Grasshopper</RootNamespace>
+    <AssemblyName>SurfaceTexture.Grasshopper</AssemblyName>
+    <TargetExt>.gha</TargetExt>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <Title>Surface Texture for Grasshopper</Title>
+    <Authors>SurfaceTexture Authors</Authors>
+    <Company>SurfaceTexture Authors</Company>
+    <Product>Surface Texture for Grasshopper</Product>
+    <Description>Maintainable Rhino/Grasshopper surface texture components.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SurfaceTexture.Core\SurfaceTexture.Core.csproj" />
+    <EmbeddedResource Include="Assets\Icons\*.png" LogicalName="SurfaceTexture.Grasshopper.Components.Icons.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="Assets\Textures\*.png" LogicalName="SurfaceTexture.Grasshopper.Assets.Textures.%(Filename)%(Extension)" />
+    <PackageReference Include="Hjg.Pngcs" />
+    <PackageReference Include="Grasshopper" ExcludeAssets="runtime" NoWarn="NU1701" />
+    <PackageReference Include="RhinoCommon" ExcludeAssets="runtime" NoWarn="NU1701" />
+  </ItemGroup>
+</Project>

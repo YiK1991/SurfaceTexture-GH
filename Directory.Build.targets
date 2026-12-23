@@ -1,0 +1,8 @@
+
+<Project>
+  <Target Name="RejectVendoredHostAssemblies" AfterTargets="Build" Condition="'$(IsTestProject)' != 'true'">
+    <Error Condition="Exists('$(TargetDir)RhinoCommon.dll')" Text="RhinoCommon.dll must be provided by Rhino and must not be copied into product output." />
+    <Error Condition="Exists('$(TargetDir)Grasshopper.dll')" Text="Grasshopper.dll must be provided by Rhino and must not be copied into product output." />
+    <Error Condition="Exists('$(TargetDir)GH_IO.dll')" Text="GH_IO.dll must be provided by Rhino and must not be copied into product output." />
+  </Target>
+</Project>
